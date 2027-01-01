@@ -1,0 +1,20 @@
+{
+  "name": "지니별 숙제장",
+  "short_name": "지니별 숙제장",
+  "description": "오늘 할 일을 아이가 스스로 보고 한 번 체크해 보상을 받는 가족 전용 로컬 숙제장",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF9EE",
+  "theme_color": "#0F6E58",
+  "icons": [
+    {
+      "src": "./monggeul-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
